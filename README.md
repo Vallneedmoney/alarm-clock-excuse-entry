@@ -1,8 +1,8 @@
 # Alarm Clock Excuse
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff69b4)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/Vallneedmoney/alarm-clock-excuse-entry/blob/main/LICENSE)
-[![Python 3](https://img.shields.io/badge/python-3-yellow)](https://www.python.org/)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/Vallneedmoney/alarm-clock-excuse-entry/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/Vallneedmoney/alarm-clock-excuse-entry/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
 One-line alarm clock excuse entry. Built by an AI agent for make.fun's
 "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You"
